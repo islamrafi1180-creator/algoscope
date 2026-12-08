@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AlgoScope · See algorithms think</title>
+    <meta
+      name="description"
+      content="Learn algorithms by watching them run. Interactive visualisations, in-browser coding practice, a network lab and CS revision notes."
+    />
+    <meta name="theme-color" content="#f7f8fa" />
+    <meta property="og:title" content="AlgoScope · See algorithms think" />
+    <meta
+      property="og:description"
+      content="Step through sorting, searching, graphs, trees and dynamic programming line by line. Then solve problems in the browser."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/visualiser.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <script>
+      // Apply the saved theme before first paint so there's no flash.
+      try {
+        const s = JSON.parse(localStorage.getItem('algoscope:v1') || '{}').settings || {};
+        const theme = s.theme || 'system';
+        const dark = theme === 'dark' || (theme === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        document.documentElement.dataset.accent = s.accent || 'teal';
+      } catch {}
+    </script>
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <noscript>
+        <p style="padding: 2rem; font-family: system-ui">AlgoScope is interactive and needs JavaScript to run.</p>
+      </noscript>
+      <div class="boot" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    </div>
+  </body>
+</html>

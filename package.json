@@ -1,0 +1,28 @@
+{
+  "name": "algoscope",
+  "version": "1.0.0",
+  "description": "Learn algorithms by watching them run. Interactive visualisations, coding practice, a network lab and CS revision notes.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve .",
+    "test": "node --test",
+    "format": "npx --yes prettier --write ."
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/islamrafi1180-creator/algoscope.git"
+  },
+  "keywords": [
+    "algorithms",
+    "data-structures",
+    "visualization",
+    "education",
+    "computer-science",
+    "javascript"
+  ]
+}
